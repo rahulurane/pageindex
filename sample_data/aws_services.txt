@@ -1,0 +1,27 @@
+Amazon Web Services (AWS) is a comprehensive cloud computing platform provided by Amazon.
+It offers over 200 fully featured services from data centers globally.
+AWS was launched in 2006 and has since become the world's most widely adopted cloud platform.
+Key services include compute, storage, databases, machine learning, and networking.
+---
+Amazon S3 (Simple Storage Service) is an object storage service offering scalability,
+data availability, security, and performance. S3 stores data as objects within buckets.
+It is commonly used for backup and restore, disaster recovery, data archiving,
+data lakes for analytics, and static website hosting. S3 offers multiple storage classes
+like S3 Standard, S3 Intelligent-Tiering, S3 Glacier, and S3 Glacier Deep Archive.
+---
+AWS Lambda is a serverless compute service that lets you run code without provisioning
+or managing servers. Lambda executes your code only when needed and scales automatically.
+You pay only for the compute time you consume. Lambda supports Python, Node.js, Java,
+Go, Ruby, and .NET. Common use cases include real-time file processing, data transformation,
+and building serverless backends for web and mobile applications.
+---
+Amazon DynamoDB is a fully managed NoSQL database service that provides fast and predictable
+performance with seamless scalability. DynamoDB supports key-value and document data models.
+It offers built-in security, backup and restore, and in-memory caching with DAX.
+DynamoDB is used for gaming, IoT, mobile backends, and microservices architectures.
+---
+Amazon Bedrock is a fully managed service that makes foundation models from leading AI
+companies available through a single API. It supports models from Anthropic, Meta, Mistral,
+and Amazon (Titan). Bedrock enables building generative AI applications with security,
+privacy, and responsible AI features. It supports RAG (Retrieval Augmented Generation),
+fine-tuning, and agents for complex multi-step tasks.
